@@ -17,6 +17,15 @@
       "blurb": "Play No-Limit Texas Hold'em against AI opponents on a real-time 3D felt table.",
       "accent": "#10b981",
       "tags": ["Cards", "3D", "Strategy"]
+    },
+    {
+      "id": "chess3d",
+      "repo": "gamefix3d/chess3d",
+      "ref": "main",
+      "title": "Chess 3D",
+      "blurb": "Play against AI or a friend, explore openings, and master tactics on a real-time 3D board.",
+      "accent": "#f59e0b",
+      "tags": ["Strategy", "3D", "AI"]
     }
   ]
 }
