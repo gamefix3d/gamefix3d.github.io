@@ -8,6 +8,15 @@
       "blurb": "Scramble, solve and learn the Rubik's Cube in a real-time 3D view.",
       "accent": "#8b5cf6",
       "tags": ["Puzzle", "3D", "Learn"]
+    },
+    {
+      "id": "poker3d",
+      "repo": "gamefix3d/poker3d",
+      "ref": "main",
+      "title": "Poker 3D",
+      "blurb": "Play No-Limit Texas Hold'em against AI opponents on a real-time 3D felt table.",
+      "accent": "#10b981",
+      "tags": ["Cards", "3D", "Strategy"]
     }
   ]
 }
