@@ -53,6 +53,15 @@
       "blurb": "Deploy your fleet, hunt enemy ships on a 3D ocean grid, and sink the Admiral AI.",
       "accent": "#0ea5e9",
       "tags": ["Strategy", "3D", "Naval"]
+    },
+    {
+      "id": "reversi3d",
+      "repo": "gamefix3d/reversi3d",
+      "ref": "main",
+      "title": "Reversi 3D",
+      "blurb": "Outflank your opponent, flip discs in 3D, and master corner strategy against AI or a friend.",
+      "accent": "#14b8a6",
+      "tags": ["Strategy", "3D", "AI"]
     }
   ]
 }
