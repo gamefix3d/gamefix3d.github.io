@@ -44,6 +44,15 @@
       "blurb": "Play classic American Checkers against AI or a friend, master multi-jumps, and explore tactics in 3D.",
       "accent": "#f43f5e",
       "tags": ["Strategy", "3D", "AI"]
+    },
+    {
+      "id": "backgammon3d",
+      "repo": "gamefix3d/backgammon3d",
+      "ref": "main",
+      "title": "Backgammon 3D",
+      "blurb": "Roll the dice, race your checkers home, double the stakes, and master strategy in real-time 3D.",
+      "accent": "#38bdf8",
+      "tags": ["Board", "3D", "AI"]
     }
   ]
 }

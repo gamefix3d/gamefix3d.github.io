@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b2518"/>
+      <stop offset="100%" stop-color="#1e120b"/>
+    </linearGradient>
+    <linearGradient id="felt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#132c27"/>
+      <stop offset="100%" stop-color="#0b1a17"/>
+    </linearGradient>
+    <radialGradient id="ivory" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d6cbb9"/>
+    </radialGradient>
+    <radialGradient id="obsidian" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Board frame -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="42" width="320" height="236" rx="14" fill="url(#wood)" stroke="#c29540" stroke-opacity="0.5" stroke-width="2"/>
+    <rect x="54" y="56" width="136" height="208" rx="4" fill="url(#felt)"/>
+    <rect x="210" y="56" width="136" height="208" rx="4" fill="url(#felt)"/>
+    <!-- Bar -->
+    <rect x="190" y="54" width="20" height="212" fill="url(#wood)"/>
+    <rect x="196" y="70" width="8" height="16" rx="2" fill="#c29540"/>
+    <rect x="196" y="234" width="8" height="16" rx="2" fill="#c29540"/>
+  </g>
+
+  <!-- Top & bottom triangles (left half) -->
+  <g opacity="0.92">
+    <polygon points="58,56 80,56 69,144" fill="#8f293b"/>
+    <polygon points="80,56 102,56 91,144" fill="#dfd3be"/>
+    <polygon points="102,56 124,56 113,144" fill="#8f293b"/>
+    <polygon points="124,56 146,56 135,144" fill="#dfd3be"/>
+    <polygon points="146,56 168,56 157,144" fill="#8f293b"/>
+    <polygon points="168,56 188,56 178,144" fill="#dfd3be"/>
+
+    <polygon points="58,264 80,264 69,176" fill="#dfd3be"/>
+    <polygon points="80,264 102,264 91,176" fill="#8f293b"/>
+    <polygon points="102,264 124,264 113,176" fill="#dfd3be"/>
+    <polygon points="124,264 146,264 135,176" fill="#8f293b"/>
+    <polygon points="146,264 168,264 157,176" fill="#dfd3be"/>
+    <polygon points="168,264 188,264 178,176" fill="#8f293b"/>
+  </g>
+
+  <!-- Top & bottom triangles (right half) -->
+  <g opacity="0.92">
+    <polygon points="212,56 234,56 223,144" fill="#8f293b"/>
+    <polygon points="234,56 256,56 245,144" fill="#dfd3be"/>
+    <polygon points="256,56 278,56 267,144" fill="#8f293b"/>
+    <polygon points="278,56 300,56 289,144" fill="#dfd3be"/>
+    <polygon points="300,56 322,56 311,144" fill="#8f293b"/>
+    <polygon points="322,56 344,56 333,144" fill="#dfd3be"/>
+
+    <polygon points="212,264 234,264 223,176" fill="#dfd3be"/>
+    <polygon points="234,264 256,264 245,176" fill="#8f293b"/>
+    <polygon points="256,264 278,264 267,176" fill="#dfd3be"/>
+    <polygon points="278,264 300,264 289,176" fill="#8f293b"/>
+    <polygon points="300,264 322,264 311,176" fill="#dfd3be"/>
+    <polygon points="322,264 344,264 333,176" fill="#8f293b"/>
+  </g>
+
+  <!-- Sample checkers -->
+  <g>
+    <circle cx="69" cy="70" r="10" fill="url(#ivory)" stroke="#a89f91" stroke-width="1"/>
+    <circle cx="69" cy="91" r="10" fill="url(#ivory)" stroke="#a89f91" stroke-width="1"/>
+    <circle cx="333" cy="70" r="10" fill="url(#obsidian)" stroke="#64748b" stroke-width="1"/>
+    <circle cx="333" cy="91" r="10" fill="url(#obsidian)" stroke="#64748b" stroke-width="1"/>
+
+    <circle cx="223" cy="250" r="10" fill="url(#ivory)" stroke="#a89f91" stroke-width="1"/>
+    <circle cx="223" cy="229" r="10" fill="url(#ivory)" stroke="#a89f91" stroke-width="1"/>
+    <circle cx="223" cy="208" r="10" fill="url(#ivory)" stroke="#a89f91" stroke-width="1"/>
+
+    <circle cx="135" cy="250" r="10" fill="url(#obsidian)" stroke="#64748b" stroke-width="1"/>
+    <circle cx="135" cy="229" r="10" fill="url(#obsidian)" stroke="#64748b" stroke-width="1"/>
+  </g>
+
+  <!-- Two dice -->
+  <g transform="translate(245 142) rotate(-10)" filter="url(#shadow)">
+    <rect x="0" y="0" width="32" height="32" rx="6" fill="#faf7f0" stroke="#cbd5e1" stroke-width="1.2"/>
+    <circle cx="10" cy="10" r="2.8" fill="#18181b"/>
+    <circle cx="22" cy="10" r="2.8" fill="#18181b"/>
+    <circle cx="16" cy="16" r="2.8" fill="#0ea5e9"/>
+    <circle cx="10" cy="22" r="2.8" fill="#18181b"/>
+    <circle cx="22" cy="22" r="2.8" fill="#18181b"/>
+  </g>
+  <g transform="translate(285 150) rotate(14)" filter="url(#shadow)">
+    <rect x="0" y="0" width="32" height="32" rx="6" fill="#faf7f0" stroke="#cbd5e1" stroke-width="1.2"/>
+    <circle cx="16" cy="16" r="3.4" fill="#dc2626"/>
+  </g>
+</svg>
