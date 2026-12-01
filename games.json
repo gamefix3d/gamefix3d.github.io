@@ -28,13 +28,13 @@
       "tags": ["Strategy", "3D", "AI"]
     },
     {
-      "id": "seabattle3d",
-      "repo": "gamefix3d/seabattle3d",
+      "id": "backgammon3d",
+      "repo": "gamefix3d/backgammon3d",
       "ref": "main",
-      "title": "Seabattle 3D",
-      "blurb": "Deploy your fleet, hunt enemy ships on a 3D ocean grid, and sink the Admiral AI.",
-      "accent": "#0ea5e9",
-      "tags": ["Strategy", "3D", "Naval"]
+      "title": "Backgammon 3D",
+      "blurb": "Roll the dice, race your checkers home, double the stakes, and master strategy in real-time 3D.",
+      "accent": "#38bdf8",
+      "tags": ["Board", "3D", "AI"]
     },
     {
       "id": "checkers3d",
@@ -46,13 +46,13 @@
       "tags": ["Strategy", "3D", "AI"]
     },
     {
-      "id": "backgammon3d",
-      "repo": "gamefix3d/backgammon3d",
+      "id": "seabattle3d",
+      "repo": "gamefix3d/seabattle3d",
       "ref": "main",
-      "title": "Backgammon 3D",
-      "blurb": "Roll the dice, race your checkers home, double the stakes, and master strategy in real-time 3D.",
-      "accent": "#38bdf8",
-      "tags": ["Board", "3D", "AI"]
+      "title": "Seabattle 3D",
+      "blurb": "Deploy your fleet, hunt enemy ships on a 3D ocean grid, and sink the Admiral AI.",
+      "accent": "#0ea5e9",
+      "tags": ["Strategy", "3D", "Naval"]
     }
   ]
 }
