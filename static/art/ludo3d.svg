@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <defs>
+    <linearGradient id="boardGlow" x1="0" y1="0" x2="400" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eab308" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#a16207" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Isometric 3D Ludo board -->
+  <g transform="translate(200 198)">
+    <polygon points="0,-90 165,-18 0,54 -165,-18" fill="#181826" stroke="#eab308" stroke-opacity="0.55" stroke-width="2"/>
+    <polygon points="0,-78 142,-18 0,42 -142,-18" fill="#f4efe4"/>
+    <polygon points="0,-78 142,-18 0,42 -142,-18" fill="url(#boardGlow)"/>
+
+    <!-- 4 colored corner yards -->
+    <polygon points="-28,-66 -88,-40 -42,-20 18,-46" fill="#ef4444" fill-opacity="0.88"/>
+    <polygon points="28,-66 88,-40 42,-20 -18,-46" fill="#10b981" fill-opacity="0.88"/>
+    <polygon points="-28,30 -88,4 -42,-16 18,10" fill="#3b82f6" fill-opacity="0.88"/>
+    <polygon points="28,30 88,4 42,-16 -18,10" fill="#f59e0b" fill-opacity="0.88"/>
+
+    <!-- Center Goal -->
+    <polygon points="0,-32 32,-18 0,-4 -32,-18" fill="#fbbf24" stroke="#181826" stroke-width="1.5"/>
+  </g>
+
+  <!-- 3D Pawn Tokens -->
+  <g transform="translate(142 152)">
+    <ellipse cx="0" cy="24" rx="14" ry="5" fill="#09090f" opacity="0.55"/>
+    <path d="M-10 22 L-5 4 L5 4 L10 22 Z" fill="#ef4444"/>
+    <circle cx="0" cy="0" r="8" fill="#f87171" stroke="#fef2f2" stroke-width="1"/>
+  </g>
+  <g transform="translate(254 152)">
+    <ellipse cx="0" cy="24" rx="14" ry="5" fill="#09090f" opacity="0.55"/>
+    <path d="M-10 22 L-5 4 L5 4 L10 22 Z" fill="#10b981"/>
+    <circle cx="0" cy="0" r="8" fill="#34d399" stroke="#ecfdf5" stroke-width="1"/>
+  </g>
+  <g transform="translate(200 176)">
+    <ellipse cx="0" cy="24" rx="14" ry="5" fill="#09090f" opacity="0.55"/>
+    <path d="M-10 22 L-5 4 L5 4 L10 22 Z" fill="#3b82f6"/>
+    <circle cx="0" cy="0" r="8" fill="#60a5fa" stroke="#eff6ff" stroke-width="1"/>
+  </g>
+</svg>

@@ -64,6 +64,15 @@
       "tags": ["Strategy", "3D", "AI"]
     },
     {
+      "id": "ludo3d",
+      "repo": "gamefix3d/ludo3d",
+      "ref": "main",
+      "title": "Ludo 3D",
+      "blurb": "Roll the dice, race your four tokens around the board, capture opponents, and reach Home first.",
+      "accent": "#eab308",
+      "tags": ["Board", "3D", "AI"]
+    },
+    {
       "id": "seabattle3d",
       "repo": "gamefix3d/seabattle3d",
       "ref": "main",
