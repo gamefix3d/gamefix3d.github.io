@@ -1,45 +1,173 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
   <defs>
-    <linearGradient id="boardGlow" x1="0" y1="0" x2="400" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#78350f" stop-opacity="0.08"/>
+    <linearGradient id="boardFrame" x1="40" y1="150" x2="360" y2="275" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1c1d2b"/>
+      <stop offset="100%" stop-color="#0d0e16"/>
     </linearGradient>
-    <linearGradient id="goldPiece" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#fef3c7"/>
-      <stop offset="55%" stop-color="#f59e0b"/>
-      <stop offset="100%" stop-color="#b45309"/>
+    <linearGradient id="goldTrim" x1="60" y1="155" x2="340" y2="265" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#b4833e" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#784b14" stop-opacity="0.75"/>
     </linearGradient>
-    <linearGradient id="ivoryPiece" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="ivoryBody" x1="-30" y1="0" x2="32" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#d6d3d1"/>
+      <stop offset="35%" stop-color="#f7f2e7"/>
+      <stop offset="75%" stop-color="#ded6c6"/>
+      <stop offset="100%" stop-color="#b9ae9b"/>
     </linearGradient>
+    <linearGradient id="ivoryTop" x1="0" y1="-1" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e5dec9"/>
+    </linearGradient>
+    <linearGradient id="ebonyBody" x1="-28" y1="0" x2="28" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#525875"/>
+      <stop offset="32%" stop-color="#31354a"/>
+      <stop offset="72%" stop-color="#1c1f2e"/>
+      <stop offset="100%" stop-color="#11131d"/>
+    </linearGradient>
+    <linearGradient id="ebonyHead" x1="-24" y1="-85" x2="24" y2="-15" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5b6282"/>
+      <stop offset="40%" stop-color="#2d3145"/>
+      <stop offset="100%" stop-color="#161824"/>
+    </linearGradient>
+    <filter id="pieceShadow" x="-30%" y="-20%" width="160%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#040409" flood-opacity="0.6"/>
+    </filter>
   </defs>
 
-  <!-- Isometric 3D board -->
-  <g transform="translate(200 220)">
-    <polygon points="0,-72 155,-12 0,48 -155,-12" fill="#181826" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="2"/>
-    <polygon points="0,-60 132,-12 0,36 -132,-12" fill="url(#boardGlow)"/>
-    <!-- Checkered perspective tiles -->
-    <polygon points="0,-60 66,-36 0,-12 -66,-36" fill="#e7e0d2" fill-opacity="0.88"/>
-    <polygon points="66,-36 132,-12 66,12 0,-12" fill="#2b2d42" fill-opacity="0.92"/>
-    <polygon points="-66,-36 0,-12 -66,12 -132,-12" fill="#2b2d42" fill-opacity="0.92"/>
-    <polygon points="0,-12 66,12 0,36 -66,12" fill="#e7e0d2" fill-opacity="0.88"/>
+  <g transform="translate(200 16) scale(1.14) translate(-200 -24)">
+  <!-- Isometric 3D Chessboard -->
+  <g transform="translate(200 222)">
+    <!-- Board 3D thickness / side bevel -->
+    <polygon points="-158,-10 0,52 158,-10 158,2 0,65 -158,2" fill="#090a10"/>
+    <!-- Outer dark frame (#12131d) -->
+    <polygon points="0,-72 158,-10 0,52 -158,-10" fill="url(#boardFrame)" stroke="#f59e0b" stroke-opacity="0.38" stroke-width="1.5"/>
+    <!-- Metallic gold trim (#926c2a) -->
+    <polygon points="0,-62 136,-10 0,42 -136,-10" fill="none" stroke="url(#goldTrim)" stroke-width="2.2"/>
+
+    <!-- 4x4 Isometric Checkered Surface (#e6dfd1 light, #2b2d42 dark) -->
+    <!-- Row 0 (top) -->
+    <polygon points="0,-60 33,-47.5 0,-35 -33,-47.5" fill="#e6dfd1"/>
+    <polygon points="33,-47.5 66,-35 33,-22.5 0,-35" fill="#2b2d42"/>
+    <polygon points="66,-35 99,-22.5 66,-10 33,-22.5" fill="#e6dfd1"/>
+    <polygon points="99,-22.5 132,-10 99,2.5 66,-10" fill="#2b2d42"/>
+    <!-- Row 1 -->
+    <polygon points="-33,-47.5 0,-35 -33,-22.5 -66,-35" fill="#2b2d42"/>
+    <polygon points="0,-35 33,-22.5 0,-10 -33,-22.5" fill="#e6dfd1"/>
+    <polygon points="33,-22.5 66,-10 33,2.5 0,-10" fill="#2b2d42"/>
+    <polygon points="66,-10 99,2.5 66,15 33,2.5" fill="#e6dfd1"/>
+    <!-- Row 2 -->
+    <polygon points="-66,-35 -33,-22.5 -66,-10 -99,-22.5" fill="#e6dfd1"/>
+    <polygon points="-33,-22.5 0,-10 -33,2.5 -66,-10" fill="#2b2d42"/>
+    <polygon points="0,-10 33,2.5 0,15 -33,2.5" fill="#e6dfd1"/>
+    <polygon points="33,2.5 66,15 33,27.5 0,15" fill="#2b2d42"/>
+    <!-- Row 3 (bottom) -->
+    <polygon points="-99,-22.5 -66,-10 -99,2.5 -132,-10" fill="#2b2d42"/>
+    <polygon points="-66,-10 -33,2.5 -66,15 -99,2.5" fill="#e6dfd1"/>
+    <polygon points="-33,2.5 0,15 -33,27.5 -66,15" fill="#2b2d42"/>
+    <polygon points="0,15 33,27.5 0,40 -33,27.5" fill="#e6dfd1"/>
+
+    <!-- Subtle active square highlight under White King -->
+    <polygon points="0,-10 33,2.5 0,15 -33,2.5" fill="#fbbf24" fill-opacity="0.22" stroke="#fbbf24" stroke-opacity="0.5" stroke-width="1"/>
   </g>
 
-  <!-- Black Knight (left-back) -->
-  <g transform="translate(135 128)">
-    <ellipse cx="0" cy="64" rx="26" ry="9" fill="#09090f" opacity="0.6"/>
-    <path d="M-20 58 C-20 48, 20 48, 20 58 L24 64 L-24 64 Z" fill="#262938" stroke="#71717a" stroke-width="1.5"/>
-    <path d="M-14 50 C-14 26, -18 14, -6 -2 C-2 -8, -8 -16, -2 -22 C4 -16, 12 -14, 18 -4 C22 4, 16 14, 6 16 C12 24, 14 38, 14 50 Z" fill="#272a3a" stroke="#a1a1aa" stroke-width="1.5"/>
+  <!-- Black Pawn (back-right, matching lathe pawn profile) -->
+  <g transform="translate(264 198) scale(0.84)" filter="url(#pieceShadow)">
+    <ellipse cx="0" cy="4" rx="24" ry="8" fill="#05050a" opacity="0.55"/>
+    <!-- Turned base -->
+    <ellipse cx="0" cy="0" rx="22" ry="7.2" fill="url(#ebonyBody)" stroke="#475569" stroke-opacity="0.45" stroke-width="1"/>
+    <path d="M-22 0 C-22 -5, -18 -9, -15 -13 L15 -13 C18 -9, 22 -5, 22 0 Z" fill="url(#ebonyBody)"/>
+    <ellipse cx="0" cy="-13" rx="15" ry="4.8" fill="#3a3f58" stroke="#64748b" stroke-opacity="0.35" stroke-width="0.8"/>
+    <!-- Tapered stem -->
+    <path d="M-13 -13 C-10 -24, -8 -34, -7.5 -40 L7.5 -40 C8 -34, 10 -24, 13 -13 Z" fill="url(#ebonyBody)"/>
+    <!-- Collar ring -->
+    <ellipse cx="0" cy="-41" rx="12.5" ry="4" fill="url(#ebonyBody)" stroke="#64748b" stroke-opacity="0.5" stroke-width="0.9"/>
+    <!-- Spherical finial head -->
+    <circle cx="0" cy="-53" r="11.5" fill="url(#ebonyBody)" stroke="#64748b" stroke-opacity="0.35" stroke-width="0.9"/>
+    <ellipse cx="-4" cy="-57" rx="3.5" ry="2.2" transform="rotate(-25 -4 -57)" fill="#94a3b8" opacity="0.35"/>
   </g>
 
-  <!-- White King (center-front) -->
-  <g transform="translate(225 112)">
-    <ellipse cx="0" cy="88" rx="30" ry="10" fill="#09090f" opacity="0.65"/>
-    <path d="M-24 80 C-24 68, 24 68, 24 80 L28 88 L-28 88 Z" fill="url(#ivoryPiece)" stroke="#e5e7eb" stroke-width="1.5"/>
-    <path d="M-15 72 L-10 22 L10 22 L15 72 Z" fill="url(#ivoryPiece)"/>
-    <path d="M-20 22 C-22 6, 22 6, 20 22 Z" fill="url(#goldPiece)"/>
-    <rect x="-3.5" y="-12" width="7" height="22" rx="2" fill="url(#goldPiece)"/>
-    <rect x="-10" y="-6" width="20" height="7" rx="2" fill="url(#goldPiece)"/>
+  <!-- Black Staunton Knight (left, facing right, matching renderer lathe base + sculpted horse head) -->
+  <g transform="translate(136 208)" filter="url(#pieceShadow)">
+    <ellipse cx="0" cy="5" rx="30" ry="10" fill="#05050a" opacity="0.65"/>
+    <!-- Lathe circular pedestal base -->
+    <ellipse cx="0" cy="0" rx="27" ry="9" fill="url(#ebonyBody)" stroke="#64748b" stroke-opacity="0.45" stroke-width="1.1"/>
+    <path d="M-27 0 C-27 -6, -22 -11, -19 -16 L19 -16 C22 -11, 27 -6, 27 0 Z" fill="url(#ebonyBody)"/>
+    <ellipse cx="0" cy="-16" rx="19" ry="6.2" fill="#3b4059" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="0.9"/>
+    <path d="M-17 -16 C-17 -20, 17 -20, 17 -16 Z" fill="#232738"/>
+
+    <!-- Extruded/beveled Staunton horse head & arched neck (facing right toward White King) -->
+    <!-- Back bevel rim for 3D depth -->
+    <path d="M-15 -18
+             C-19 -34, -20 -54, -12 -70
+             C-8 -78, -3 -84, 1 -90
+             L4 -81
+             C11 -78, 19 -71, 25 -63
+             C27 -60, 26 -55, 22 -53
+             L14 -50
+             C11 -49, 8 -51, 5 -54
+             C7 -45, 12 -33, 15 -18 Z"
+          transform="translate(-3.5, 1.5)"
+          fill="#121420"/>
+    <!-- Main sculpted knight body -->
+    <path d="M-14 -17
+             C-18 -34, -19 -54, -11 -70
+             C-7 -78, -2 -84, 2 -91
+             L6 -81
+             C13 -78, 21 -70, 26 -62
+             C28 -59, 27 -54, 23 -52
+             L14 -49
+             C10 -48, 7 -50, 4 -54
+             C6 -44, 12 -32, 15 -17
+             C6 -14, -6 -14, -14 -17 Z"
+          fill="url(#ebonyHead)"
+          stroke="#94a3b8"
+          stroke-opacity="0.55"
+          stroke-width="1.2"
+          stroke-linejoin="round"/>
+    <!-- Inner ear & mane bevel highlight -->
+    <path d="M-9 -24 C-13 -40, -13 -56, -7 -69 C-4 -75, -1 -80, 2 -85"
+          stroke="#cbd5e1"
+          stroke-opacity="0.38"
+          stroke-width="2"
+          stroke-linecap="round"
+          fill="none"/>
+    <!-- Eye & nostril detail -->
+    <circle cx="9" cy="-71" r="1.8" fill="#94a3b8" opacity="0.7"/>
+    <circle cx="22" cy="-57" r="1.3" fill="#0f111a" opacity="0.8"/>
+  </g>
+
+  <!-- White Staunton King (center-front, matching renderer lathe collars + flared crown + cross) -->
+  <g transform="translate(208 228)" filter="url(#pieceShadow)">
+    <ellipse cx="0" cy="6" rx="34" ry="11.5" fill="#05050a" opacity="0.7"/>
+
+    <!-- Lower lathe pedestal base -->
+    <ellipse cx="0" cy="0" rx="31" ry="10.2" fill="url(#ivoryBody)" stroke="#a8a29e" stroke-width="1"/>
+    <path d="M-31 0 C-31 -7, -26 -13, -22 -18 L22 -18 C26 -13, 31 -7, 31 0 Z" fill="url(#ivoryBody)"/>
+    <ellipse cx="0" cy="-18" rx="22" ry="7" fill="url(#ivoryTop)" stroke="#d6d3d1" stroke-width="0.9"/>
+
+    <!-- Lower torus moulding -->
+    <path d="M-20 -18 C-20 -24, -16 -27, -14 -30 L14 -30 C16 -27, 20 -24, 20 -18 Z" fill="url(#ivoryBody)"/>
+
+    <!-- Slender concave column shaft -->
+    <path d="M-14 -30 C-11.5 -46, -11 -62, -12.5 -76 L12.5 -76 C11 -62, 11.5 -46, 14 -30 Z" fill="url(#ivoryBody)"/>
+
+    <!-- Upper Staunton collar ring -->
+    <ellipse cx="0" cy="-76" rx="18.5" ry="5.6" fill="url(#ivoryBody)" stroke="#a8a29e" stroke-width="0.9"/>
+    <ellipse cx="0" cy="-78.5" rx="17" ry="5" fill="url(#ivoryTop)"/>
+
+    <!-- Flared King crown cup -->
+    <path d="M-13 -79 L-19.5 -103 L19.5 -103 L13 -79 Z" fill="url(#ivoryBody)" stroke="#d6d3d1" stroke-width="0.7"/>
+    <ellipse cx="0" cy="-103" rx="19.5" ry="5.8" fill="url(#ivoryTop)" stroke="#cbd5e1" stroke-width="1"/>
+    <!-- Crown dome -->
+    <path d="M-13 -103 C-10 -111, 10 -111, 13 -103 Z" fill="url(#ivoryBody)"/>
+
+    <!-- Finial cross matching renderer (solid seamless ivory) -->
+    <path d="M-3 -126 H3 V-120 H9 V-114.5 H3 V-105 H-3 V-114.5 H-9 V-120 H-3 Z" fill="url(#ivoryBody)" stroke="#a8a29e" stroke-width="0.8" stroke-linejoin="round"/>
+
+    <!-- Vertical specular highlight along lathe body -->
+    <path d="M-7 -33 L-6 -73" stroke="#ffffff" stroke-opacity="0.75" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M-8 -83 L-11 -100" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
   </g>
 </svg>
