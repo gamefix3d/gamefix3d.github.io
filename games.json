@@ -55,6 +55,15 @@
       "tags": ["Strategy", "3D", "AI"]
     },
     {
+      "id": "mill3d",
+      "repo": "gamefix3d/mill3d",
+      "ref": "main",
+      "title": "Mill 3D",
+      "blurb": "Place pieces, form mills, fly at three men, and outsmart the AI in classic Nine Men's Morris.",
+      "accent": "#f97316",
+      "tags": ["Strategy", "3D", "AI"]
+    },
+    {
       "id": "seabattle3d",
       "repo": "gamefix3d/seabattle3d",
       "ref": "main",
