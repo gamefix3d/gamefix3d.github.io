@@ -80,6 +80,96 @@
       "blurb": "Deploy your fleet, hunt enemy ships on a 3D ocean grid, and sink the Admiral AI.",
       "accent": "#0ea5e9",
       "tags": ["Strategy", "3D", "Naval"]
+    },
+    {
+      "id": "pool3d",
+      "repo": "gamefix3d/pool3d",
+      "ref": "main",
+      "title": "Pool 3D",
+      "blurb": "Aim, set power, sink solids or stripes, and pocket the 8-ball on a 3D billiards table.",
+      "accent": "#10b981",
+      "tags": ["Arcade", "3D", "AI"]
+    },
+    {
+      "id": "rummy3d",
+      "repo": "gamefix3d/rummy3d",
+      "ref": "main",
+      "title": "Rummy 3D",
+      "blurb": "Draw, form sets and runs, lay down melds, and empty your hand before the AI.",
+      "accent": "#8b5cf6",
+      "tags": ["Cards", "3D", "AI"]
+    },
+    {
+      "id": "roulette3d",
+      "repo": "gamefix3d/roulette3d",
+      "ref": "main",
+      "title": "Roulette 3D",
+      "blurb": "Place inside and outside bets and spin the European single-zero 3D wheel.",
+      "accent": "#ef4444",
+      "tags": ["Casino", "3D", "Wheel"]
+    },
+    {
+      "id": "blackjack3d",
+      "repo": "gamefix3d/blackjack3d",
+      "ref": "main",
+      "title": "Blackjack 3D",
+      "blurb": "Hit, stand, or double down to beat the dealer to 21 on a real-time 3D felt table.",
+      "accent": "#059669",
+      "tags": ["Cards", "3D", "Casino"]
+    },
+    {
+      "id": "baccarat3d",
+      "repo": "gamefix3d/baccarat3d",
+      "ref": "main",
+      "title": "Baccarat 3D",
+      "blurb": "Bet on Player, Banker, or Tie in classic Punto Banco on a 3D felt table.",
+      "accent": "#d97706",
+      "tags": ["Cards", "3D", "Casino"]
+    },
+    {
+      "id": "craps3d",
+      "repo": "gamefix3d/craps3d",
+      "ref": "main",
+      "title": "Craps 3D",
+      "blurb": "Set the Point on the Come-Out roll, bet Pass or Field, and roll 3D dice.",
+      "accent": "#e11d48",
+      "tags": ["Dice", "3D", "Casino"]
+    },
+    {
+      "id": "reddog3d",
+      "repo": "gamefix3d/reddog3d",
+      "ref": "main",
+      "title": "RedDog 3D",
+      "blurb": "Call or raise on the spread between two cards and win up to 11:1.",
+      "accent": "#f43f5e",
+      "tags": ["Cards", "3D", "Casino"]
+    },
+    {
+      "id": "belote3d",
+      "repo": "gamefix3d/belote3d",
+      "ref": "main",
+      "title": "Belote 3D",
+      "blurb": "Bid for trump, play 4-player partnership tricks, and score Belote-Rebelote.",
+      "accent": "#6366f1",
+      "tags": ["Cards", "3D", "Strategy"]
+    },
+    {
+      "id": "skat3d",
+      "repo": "gamefix3d/skat3d",
+      "ref": "main",
+      "title": "Skat 3D",
+      "blurb": "Win the bid, pick up the Skat, declare Suit, Grand, or Null, and take 61+ points.",
+      "accent": "#0ea5e9",
+      "tags": ["Cards", "3D", "Strategy"]
+    },
+    {
+      "id": "monopoly3d",
+      "repo": "gamefix3d/monopoly3d",
+      "ref": "main",
+      "title": "Monopoly 3D",
+      "blurb": "Roll simultaneously, buy Title Deeds, flip Chance cards, and trade fast in 4-round Speed Monopoly.",
+      "accent": "#10b981",
+      "tags": ["Board", "3D", "AI"]
     }
   ]
 }

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <defs>
+    <linearGradient id="poolFelt" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#10b981"/><stop offset="100%" stop-color="#064e3b"/></linearGradient>
+    <radialGradient id="cueBall" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#ffffff"/><stop offset="65%" stop-color="#e2e8f0"/><stop offset="100%" stop-color="#94a3b8"/></radialGradient>
+    <radialGradient id="eightBall" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#3f3f46"/><stop offset="70%" stop-color="#18181b"/><stop offset="100%" stop-color="#09090b"/></radialGradient>
+    <radialGradient id="redBall" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#f87171"/><stop offset="70%" stop-color="#dc2626"/><stop offset="100%" stop-color="#7f1d1d"/></radialGradient>
+    <linearGradient id="cueStick" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#451a03"/><stop offset="55%" stop-color="#b45309"/><stop offset="100%" stop-color="#fef3c7"/></linearGradient>
+  </defs>
+  <g transform="translate(200 198)">
+    <polygon points="0,-82 162,-16 0,50 -162,-16" fill="#2a1810" stroke="#d97706" stroke-opacity="0.65" stroke-width="2.5"/>
+    <polygon points="0,-70 138,-16 0,38 -138,-16" fill="url(#poolFelt)"/>
+    <ellipse cx="-132" cy="-16" rx="10" ry="6" fill="#09090f"/><ellipse cx="132" cy="-16" rx="10" ry="6" fill="#09090f"/>
+    <ellipse cx="0" cy="-68" rx="10" ry="5" fill="#09090f"/><ellipse cx="0" cy="36" rx="10" ry="5" fill="#09090f"/>
+  </g>
+  <ellipse cx="145" cy="198" rx="22" ry="8" fill="#09090f" opacity="0.55"/><circle cx="145" cy="182" r="20" fill="url(#cueBall)"/>
+  <ellipse cx="222" cy="172" rx="22" ry="8" fill="#09090f" opacity="0.55"/><circle cx="222" cy="156" r="20" fill="url(#eightBall)"/><circle cx="222" cy="154" r="8" fill="#fafaf9"/><text x="222" y="158" font-size="11" font-weight="800" fill="#18181b" text-anchor="middle">8</text>
+  <ellipse cx="264" cy="194" rx="22" ry="8" fill="#09090f" opacity="0.55"/><circle cx="264" cy="178" r="20" fill="url(#redBall)"/>
+  <g transform="translate(46 218) rotate(-20)"><rect x="0" y="-4" width="95" height="8" rx="4" fill="url(#cueStick)" stroke="#18181b" stroke-width="0.8"/></g>
+</svg>

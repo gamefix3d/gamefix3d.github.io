@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <defs>
+    <linearGradient id="dieIvory" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#d6d3d1"/></linearGradient>
+    <linearGradient id="dieRuby" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fb7185"/><stop offset="55%" stop-color="#e11d48"/><stop offset="100%" stop-color="#881337"/></linearGradient>
+  </defs>
+  <ellipse cx="200" cy="235" rx="145" ry="36" fill="#064e3b" fill-opacity="0.45" stroke="#fb7185" stroke-opacity="0.45" stroke-width="2"/>
+  <g transform="translate(148 148) rotate(-14)"><rect x="-40" y="-40" width="80" height="80" rx="16" fill="url(#dieIvory)" stroke="#cbd5e1" stroke-width="2"/><circle cx="-18" cy="-18" r="7" fill="#18181b"/><circle cx="18" cy="18" r="7" fill="#18181b"/><circle cx="0" cy="0" r="7" fill="#dc2626"/></g>
+  <g transform="translate(248 172) rotate(16)"><rect x="-40" y="-40" width="80" height="80" rx="16" fill="url(#dieRuby)" stroke="#fda4af" stroke-width="2"/><circle cx="-18" cy="-18" r="6.5" fill="#fafaf9"/><circle cx="18" cy="-18" r="6.5" fill="#fafaf9"/><circle cx="-18" cy="18" r="6.5" fill="#fafaf9"/><circle cx="18" cy="18" r="6.5" fill="#fafaf9"/></g>
+</svg>
