@@ -170,6 +170,69 @@
       "blurb": "Roll simultaneously, buy Title Deeds, flip Chance cards, and trade fast in 4-round Speed Monopoly.",
       "accent": "#10b981",
       "tags": ["Board", "3D", "AI"]
+    },
+    {
+      "id": "go3d",
+      "repo": "gamefix3d/go3d",
+      "ref": "main",
+      "title": "Go 3D",
+      "blurb": "Place slate and shell stones on a 3D wooden goban, capture groups, and claim territory.",
+      "accent": "#f59e0b",
+      "tags": ["Strategy", "3D", "AI"]
+    },
+    {
+      "id": "hex3d",
+      "repo": "gamefix3d/hex3d",
+      "ref": "main",
+      "title": "Hex 3D",
+      "blurb": "Build an unbroken hexagonal bridge across the board before your opponent.",
+      "accent": "#38bdf8",
+      "tags": ["Strategy", "3D", "AI"]
+    },
+    {
+      "id": "dominoes3d",
+      "repo": "gamefix3d/dominoes3d",
+      "ref": "main",
+      "title": "Dominoes 3D",
+      "blurb": "Match open ends, draw from the boneyard, and empty your hand on a 3D felt table.",
+      "accent": "#10b981",
+      "tags": ["Board", "3D", "AI"]
+    },
+    {
+      "id": "yahtzee3d",
+      "repo": "gamefix3d/yahtzee3d",
+      "ref": "main",
+      "title": "Yahtzee 3D",
+      "blurb": "Roll 5 3D dice, lock keepers, and fill all 13 scorecard categories against AI.",
+      "accent": "#eab308",
+      "tags": ["Dice", "3D", "AI"]
+    },
+    {
+      "id": "bowling3d",
+      "repo": "gamefix3d/bowling3d",
+      "ref": "main",
+      "title": "Bowling 3D",
+      "blurb": "Aim, set power and hook spin, and knock down all 10 pins across 10 frames.",
+      "accent": "#0ea5e9",
+      "tags": ["Arcade", "3D", "Physics"]
+    },
+    {
+      "id": "airhockey3d",
+      "repo": "gamefix3d/airhockey3d",
+      "ref": "main",
+      "title": "Air Hockey 3D",
+      "blurb": "Glide your mallet across a neon 3D rink and score 7 goals against the AI striker.",
+      "accent": "#22d3ee",
+      "tags": ["Arcade", "3D", "AI"]
+    },
+    {
+      "id": "minesweeper3d",
+      "repo": "gamefix3d/minesweeper3d",
+      "ref": "main",
+      "title": "Minesweeper 3D",
+      "blurb": "Scan a raised 3D tile grid, flag hidden mines, and clear the field safely.",
+      "accent": "#f43f5e",
+      "tags": ["Puzzle", "3D", "Logic"]
     }
   ]
 }

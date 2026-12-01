@@ -1,0 +1,10 @@
+<svg viewBox="0 0 280 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="280" height="180" rx="16" fill="#0b1120"/>
+  <g stroke="#38bdf8" stroke-width="1.6">
+    <polygon points="105,36 127,49 127,75 105,88 83,75 83,49" fill="#ef4444"/>
+    <polygon points="153,36 175,49 175,75 153,88 131,75 131,49" fill="#1e293b"/>
+    <polygon points="129,78 151,91 151,117 129,130 107,117 107,91" fill="#ef4444"/>
+    <polygon points="177,78 199,91 199,117 177,130 155,117 155,91" fill="#3b82f6"/>
+    <polygon points="153,120 175,133 175,159 153,172 131,159 131,133" fill="#ef4444"/>
+  </g>
+</svg>

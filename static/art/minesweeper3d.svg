@@ -1,0 +1,16 @@
+<svg viewBox="0 0 280 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="280" height="180" rx="16" fill="#0f172a"/>
+  <g transform="translate(58 26)">
+    <rect x="0" y="0" width="50" height="50" rx="6" fill="#334155" stroke="#64748b" stroke-width="2"/>
+    <rect x="58" y="0" width="50" height="50" rx="6" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+    <text x="83" y="34" font-size="26" font-weight="900" fill="#38bdf8" text-anchor="middle" font-family="monospace">1</text>
+    <rect x="116" y="0" width="50" height="50" rx="6" fill="#334155" stroke="#64748b" stroke-width="2"/>
+    <rect x="0" y="58" width="50" height="50" rx="6" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+    <text x="25" y="92" font-size="26" font-weight="900" fill="#22c55e" text-anchor="middle" font-family="monospace">2</text>
+    <rect x="58" y="58" width="50" height="50" rx="6" fill="#334155" stroke="#ef4444" stroke-width="2"/>
+    <circle cx="83" cy="83" r="13" fill="#090d16" stroke="#ef4444" stroke-width="2.5"/>
+    <rect x="116" y="58" width="50" height="50" rx="6" fill="#334155" stroke="#64748b" stroke-width="2"/>
+    <line x1="141" y1="70" x2="141" y2="98" stroke="#e2e8f0" stroke-width="3"/>
+    <polygon points="141,70 157,77 141,84" fill="#ef4444"/>
+  </g>
+</svg>

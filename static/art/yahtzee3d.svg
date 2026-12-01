@@ -1,0 +1,19 @@
+<svg viewBox="0 0 280 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="280" height="180" rx="16" fill="#064e3b"/>
+  <g transform="translate(46 46) rotate(-12)">
+    <rect width="68" height="68" rx="12" fill="#faf8f2" stroke="#cbd5e1" stroke-width="2"/>
+    <circle cx="34" cy="34" r="7" fill="#dc2626"/>
+  </g>
+  <g transform="translate(110 62)">
+    <rect width="68" height="68" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="2.5"/>
+    <circle cx="22" cy="22" r="5" fill="#0f172a"/><circle cx="46" cy="22" r="5" fill="#0f172a"/>
+    <circle cx="34" cy="34" r="5" fill="#0f172a"/>
+    <circle cx="22" cy="46" r="5" fill="#0f172a"/><circle cx="46" cy="46" r="5" fill="#0f172a"/>
+  </g>
+  <g transform="translate(174 38) rotate(14)">
+    <rect width="68" height="68" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <circle cx="22" cy="20" r="4.5" fill="#0f172a"/><circle cx="46" cy="20" r="4.5" fill="#0f172a"/>
+    <circle cx="22" cy="34" r="4.5" fill="#0f172a"/><circle cx="46" cy="34" r="4.5" fill="#0f172a"/>
+    <circle cx="22" cy="48" r="4.5" fill="#0f172a"/><circle cx="46" cy="48" r="4.5" fill="#0f172a"/>
+  </g>
+</svg>
