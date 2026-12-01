@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <defs>
+    <linearGradient id="boardGlow" x1="0" y1="0" x2="400" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#881337" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="redDisc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="55%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+    <linearGradient id="darkDisc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3f445e"/>
+      <stop offset="100%" stop-color="#171923"/>
+    </linearGradient>
+    <linearGradient id="goldCrown" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Isometric 3D board -->
+  <g transform="translate(200 220)">
+    <polygon points="0,-72 155,-12 0,48 -155,-12" fill="#181826" stroke="#f43f5e" stroke-opacity="0.45" stroke-width="2"/>
+    <polygon points="0,-60 132,-12 0,36 -132,-12" fill="url(#boardGlow)"/>
+    <polygon points="0,-60 66,-36 0,-12 -66,-36" fill="#e7e0d2" fill-opacity="0.88"/>
+    <polygon points="66,-36 132,-12 66,12 0,-12" fill="#2b2d42" fill-opacity="0.92"/>
+    <polygon points="-66,-36 0,-12 -66,12 -132,-12" fill="#2b2d42" fill-opacity="0.92"/>
+    <polygon points="0,-12 66,12 0,36 -66,12" fill="#e7e0d2" fill-opacity="0.88"/>
+  </g>
+
+  <!-- Black Checker (left-back) -->
+  <g transform="translate(134 176)">
+    <ellipse cx="0" cy="18" rx="34" ry="13" fill="#09090f" opacity="0.65"/>
+    <path d="M-32 4 v12 a32 12 0 0 0 64 0 v-12 z" fill="#171923" stroke="#52525b" stroke-width="1.2"/>
+    <ellipse cx="0" cy="4" rx="32" ry="12" fill="url(#darkDisc)" stroke="#71717a" stroke-width="1.4"/>
+    <ellipse cx="0" cy="4" rx="22" ry="8" fill="none" stroke="#52525b" stroke-width="1.2"/>
+  </g>
+
+  <!-- Red King Checker (double-stacked with gold crown) -->
+  <g transform="translate(232 166)">
+    <ellipse cx="0" cy="30" rx="38" ry="14" fill="#09090f" opacity="0.7"/>
+    <!-- Bottom disc -->
+    <path d="M-34 14 v12 a34 13 0 0 0 68 0 v-12 z" fill="#881337" stroke="#fb7185" stroke-width="1"/>
+    <ellipse cx="0" cy="14" rx="34" ry="13" fill="url(#redDisc)"/>
+    <!-- Top disc -->
+    <path d="M-34 0 v12 a34 13 0 0 0 68 0 v-12 z" fill="#9f1239" stroke="#fda4af" stroke-width="1.2"/>
+    <ellipse cx="0" cy="0" rx="34" ry="13" fill="url(#redDisc)" stroke="#fda4af" stroke-width="1.4"/>
+    <!-- Gold crown ring -->
+    <ellipse cx="0" cy="0" rx="20" ry="7.5" fill="none" stroke="url(#goldCrown)" stroke-width="3.2"/>
+    <circle cx="0" cy="0" r="4.5" fill="url(#goldCrown)"/>
+  </g>
+</svg>
