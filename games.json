@@ -35,6 +35,15 @@
       "blurb": "Deploy your fleet, hunt enemy ships on a 3D ocean grid, and sink the Admiral AI.",
       "accent": "#0ea5e9",
       "tags": ["Strategy", "3D", "Naval"]
+    },
+    {
+      "id": "checkers3d",
+      "repo": "gamefix3d/checkers3d",
+      "ref": "main",
+      "title": "Checkers 3D",
+      "blurb": "Play classic American Checkers against AI or a friend, master multi-jumps, and explore tactics in 3D.",
+      "accent": "#f43f5e",
+      "tags": ["Strategy", "3D", "AI"]
     }
   ]
 }
