@@ -1,0 +1,13 @@
+# GameFix3D — Agent Instructions
+
+## New Game Standards (Required for Every Game)
+1. **Premium & Realistic Artwork & Icons**:
+   - **App shell card art** (`static/art/<id>.svg` and `public/art/<id>.svg`) and **in-game `.logo-mark` header icon** (`<id>/index.html`, wrapped in `<a href="/">`) must look **premium and realistic**:
+     - Use multi-stop `linearGradient` / `radialGradient` fills, drop shadows (`feDropShadow`), specular highlights, bevels, wood/felt/metallic textures, and 3D depth — never flat, bare solid-color shapes.
+2. **Consistent UX**:
+   - Top-left clickable `<a href="/">` `.logo-mark` linking back to the app shell.
+   - `Play` / `Rules` tabs, dark glassmorphism Tailwind v4 styling, and right-panel appearance/theme `<select>` pickers persisted in `localStorage` (`src/themes.js`).
+3. **Documentation**:
+   - Every game repository must include `FEATURES.md`, `BACKLOG.md`, and `AGENTS.md`. Update `FEATURES.md` and `BACKLOG.md` whenever backlog items are implemented.
+4. **Automated Tests**:
+   - Every game must have thorough unit tests (`npm test` -> `node --test "tests/*.test.js"`) covering all gameplay logic, edge cases, and AI.
