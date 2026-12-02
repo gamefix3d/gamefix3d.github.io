@@ -7,6 +7,7 @@
 2. **Consistent UX**:
    - Top-left clickable `<a href="/">` `.logo-mark` linking back to the app shell.
    - `Play` / `Rules` tabs, dark glassmorphism Tailwind v4 styling, and right-panel appearance/theme `<select>` pickers persisted in `localStorage` (`src/themes.js`).
+   - Consistent end-game celebration & result effects (`src/endgame.js`: confetti/ember/shimmer particle bursts, Web Audio chimes, and glassmorphic result overlay with `Play Again` and `View Board`, or non-blocking floating win banners for round-based casino games).
 3. **Documentation**:
    - Every game repository must include `FEATURES.md`, `BACKLOG.md`, and `AGENTS.md`. Update `FEATURES.md` and `BACKLOG.md` whenever backlog items are implemented.
 4. **Automated Tests**:
