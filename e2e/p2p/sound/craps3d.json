@@ -1,0 +1,17 @@
+{
+  "steps": [
+    { "click": "[data-chip=\"50\"]" },
+    { "click": "#bet-pass" },
+    { "eval": "window.__gf3d.roll([3, 4])" },
+    { "wait": 1200 },
+    { "click": "#bet-pass" },
+    { "eval": "window.__gf3d.roll([2, 2])" },
+    { "wait": 1200 },
+    { "click": "#bet-field" },
+    { "click": "#btn-clear" },
+    { "click": "#bet-field" },
+    { "eval": "window.__gf3d.roll([3, 4])" },
+    { "wait": 1200 }
+  ],
+  "expect": ["chip", "chips", "dice", "clack", "cash", "chime", "bad"]
+}

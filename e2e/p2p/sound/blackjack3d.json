@@ -1,0 +1,16 @@
+{
+  "steps": [
+    { "click": "[data-bet=\"50\"]" },
+    { "eval": "window.__gf3d.deal({ player: [{rank:10,suit:'spades',id:'a'},{rank:6,suit:'hearts',id:'b'}], dealer: [{rank:10,suit:'clubs',id:'c'},{rank:6,suit:'diamonds',id:'d'}] })" },
+    { "wait": 1500 },
+    { "eval": "window.__gf3d.hit({rank:10,suit:'hearts',id:'e'})" },
+    { "wait": 800 },
+    { "eval": "window.__gf3d.deal({ player: [{rank:1,suit:'spades',id:'f'},{rank:13,suit:'hearts',id:'g'}], dealer: [{rank:9,suit:'clubs',id:'h'},{rank:6,suit:'diamonds',id:'i'}] })" },
+    { "wait": 2500 },
+    { "eval": "window.__gf3d.deal({ player: [{rank:10,suit:'spades',id:'j'},{rank:8,suit:'hearts',id:'k'}], dealer: [{rank:10,suit:'clubs',id:'l'},{rank:8,suit:'diamonds',id:'m'}] })" },
+    { "wait": 1200 },
+    { "eval": "window.__gf3d.stand()" },
+    { "wait": 1500 }
+  ],
+  "expect": ["chip", "chips", "shuffle", "deal", "flip", "bad", "chime", "cash", "tick"]
+}

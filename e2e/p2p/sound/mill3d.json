@@ -1,0 +1,14 @@
+{
+  "steps": [
+    { "click": "#btn-new-game" },
+    { "wait": 300 },
+    { "eval": "window.__gf3d.playMove(window.__gf3d.legalMoves()[0])" },
+    { "wait": 2500 },
+    { "click": "#btn-undo" },
+    { "wait": 300 },
+    { "eval": "window.__gf3d.setState('ww' + '.'.repeat(19) + 'bb.:w:7:7')" },
+    { "eval": "window.__gf3d.playMove(window.__gf3d.legalMoves().find(m => m.remove !== null))" },
+    { "wait": 2500 }
+  ],
+  "expect": ["place", "chime", "capture", "shuffle", "slide", "turn"]
+}

@@ -1,0 +1,15 @@
+{
+  "steps": [
+    { "eval": "window.__gf3d.roll()" },
+    { "wait": 3500 },
+    { "eval": "window.__gf3d.toggleHold(0)" },
+    { "wait": 300 },
+    { "eval": "window.__gf3d.toggleHold(0)" },
+    { "wait": 300 },
+    { "eval": "window.__gf3d.score('chance')" },
+    { "wait": 12000 },
+    { "click": "#btn-reset" },
+    { "wait": 400 }
+  ],
+  "expect": ["dice", "select", "deselect", "good", "turn", "shuffle"]
+}

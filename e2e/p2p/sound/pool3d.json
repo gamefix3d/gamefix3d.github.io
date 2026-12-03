@@ -1,0 +1,9 @@
+{
+  "steps": [
+    { "eval": "window.__gf3d.shoot(0, 20)" },
+    { "wait": 7000 },
+    { "click": "#btn-reset" },
+    { "wait": 400 }
+  ],
+  "expect": ["strike", "clack", "bounce", "shuffle"]
+}

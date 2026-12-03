@@ -1,0 +1,13 @@
+{
+  "steps": [
+    { "eval": "window.__gf3d.setPuck(0.3, 0, 6, 0)" },
+    { "wait": 900 },
+    { "eval": "window.__gf3d.setPuck(0, 1.2, 0, 5)" },
+    { "wait": 900 },
+    { "eval": "window.__gf3d.setPuck(0.9, -4.1, 0, -8)" },
+    { "wait": 600 },
+    { "click": "#btn-reset" },
+    { "wait": 300 }
+  ],
+  "expect": ["clack", "puck", "goal", "whoosh"]
+}

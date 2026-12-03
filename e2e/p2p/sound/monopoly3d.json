@@ -1,0 +1,20 @@
+{
+  "steps": [
+    {
+      "eval": "(async()=>{const sleep=ms=>new Promise(r=>setTimeout(r,ms));const g=()=>window.__gf3d.game;\nfor(let i=0;i<8;i++){const r=window.__gf3d.rollForced(6);await sleep(700);if(g().getPlayer(0).pendingBuySpace!==null){document.getElementById('btn-buy').click();await sleep(300);}}\ndocument.getElementById('btn-skip-stage').click();await sleep(900);\ndocument.getElementById('btn-skip-stage').click();await sleep(500);\ndocument.getElementById('btn-reset').click();await sleep(300);})()"
+    },
+    {
+      "wait": 6500
+    }
+  ],
+  "expect": [
+    "dice",
+    "tick",
+    "buy",
+    "coin",
+    "cash",
+    "flip",
+    "turn",
+    "shuffle"
+  ]
+}

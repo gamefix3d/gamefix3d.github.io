@@ -1,0 +1,15 @@
+{
+  "steps": [
+    { "eval": "window.__gf3d.playTile(0, 'right')" },
+    { "wait": 1600 },
+    { "eval": "(() => { const g = window.__gf3d.game; g.chain = [{ a: 1, b: 2 }]; g.hands[0] = [{ a: 5, b: 5, id: '5-5' }]; g.hands[1] = [{ a: 6, b: 6, id: '6-6' }]; g.turn = 0; g.passes = 0; g.winner = null; window.__gf3d.playTile(99, 'right'); })()" },
+    { "click": "#btn-draw" },
+    { "wait": 800 },
+    { "eval": "(() => { const g = window.__gf3d.game; g.boneyard = []; g.hands[1] = [{ a: 1, b: 1, id: '1-1' }, { a: 3, b: 3, id: '3-3' }]; g.hands[0] = [{ a: 5, b: 5, id: '5-5' }]; g.turn = 0; g.passes = 0; g.winner = null; window.__gf3d.playTile(99, 'right'); })()" },
+    { "click": "#btn-pass" },
+    { "wait": 800 },
+    { "click": "#btn-reset" },
+    { "wait": 400 }
+  ],
+  "expect": ["clack", "slide", "tick", "shuffle"]
+}

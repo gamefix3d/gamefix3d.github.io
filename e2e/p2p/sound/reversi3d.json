@@ -1,0 +1,11 @@
+{
+  "steps": [
+    { "click": "#btn-new-game" },
+    { "wait": 300 },
+    { "eval": "window.__gf3d.playMove(window.__gf3d.legalMoves()[0])" },
+    { "wait": 4000 },
+    { "click": "#btn-undo" },
+    { "wait": 300 }
+  ],
+  "expect": ["place", "flip", "shuffle", "slide", "turn"]
+}

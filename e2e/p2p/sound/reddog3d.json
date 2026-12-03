@@ -1,0 +1,18 @@
+{
+  "steps": [
+    { "click": "[data-chip=\"50\"]" },
+    { "eval": "window.__gf3d.deal([{rank:2,suit:'spades',id:'a'},{rank:9,suit:'hearts',id:'b'}])" },
+    { "wait": 600 },
+    { "eval": "window.__gf3d.resolve(true, {rank:5,suit:'clubs',id:'c'})" },
+    { "wait": 1800 },
+    { "eval": "window.__gf3d.deal([{rank:2,suit:'spades',id:'d'},{rank:12,suit:'hearts',id:'e'}])" },
+    { "wait": 600 },
+    { "eval": "window.__gf3d.resolve(false, {rank:13,suit:'clubs',id:'f'})" },
+    { "wait": 1800 },
+    { "eval": "window.__gf3d.deal([{rank:7,suit:'spades',id:'g'},{rank:7,suit:'hearts',id:'h'},{rank:7,suit:'clubs',id:'i'}])" },
+    { "wait": 2000 },
+    { "eval": "window.__gf3d.deal([{rank:7,suit:'spades',id:'j'},{rank:8,suit:'hearts',id:'k'}])" },
+    { "wait": 1500 }
+  ],
+  "expect": ["chip", "chips", "shuffle", "deal", "flip", "cash", "bad", "chime", "tick"]
+}

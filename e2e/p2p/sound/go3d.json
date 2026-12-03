@@ -1,0 +1,61 @@
+{
+  "steps": [
+    {
+      "eval": "(() => { const m = document.getElementById('mode-select'); m.value = 'local'; m.dispatchEvent(new Event('change')); })()"
+    },
+    {
+      "wait": 300
+    },
+    {
+      "eval": "window.__gf3d.playMove(0, 1)"
+    },
+    {
+      "eval": "window.__gf3d.playMove(0, 0)"
+    },
+    {
+      "eval": "window.__gf3d.playMove(1, 0)"
+    },
+    {
+      "wait": 300
+    },
+    {
+      "eval": "window.__gf3d.playMove(0, 1)"
+    },
+    {
+      "wait": 200
+    },
+    {
+      "click": "#btn-pass"
+    },
+    {
+      "click": "#btn-undo"
+    },
+    {
+      "click": "#btn-reset"
+    },
+    {
+      "wait": 300
+    },
+    {
+      "eval": "(() => { const m = document.getElementById('mode-select'); m.value = 'ai'; m.dispatchEvent(new Event('change')); })()"
+    },
+    {
+      "wait": 300
+    },
+    {
+      "click": "#board"
+    },
+    {
+      "wait": 1500
+    }
+  ],
+  "expect": [
+    "stone",
+    "pop",
+    "error",
+    "tick",
+    "slide",
+    "shuffle",
+    "turn"
+  ]
+}

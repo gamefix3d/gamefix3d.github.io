@@ -1,0 +1,15 @@
+{
+  "steps": [
+    { "eval": "window.__gf3d.drawStock()" },
+    { "wait": 300 },
+    { "eval": "window.__gf3d.discard(window.__gf3d.game.hands[0][0].id)" },
+    { "wait": 2500 },
+    { "eval": "window.__gf3d.drawDiscard()" },
+    { "wait": 300 },
+    { "click": "#btn-sort" },
+    { "wait": 300 },
+    { "click": "#btn-new-game" },
+    { "wait": 400 }
+  ],
+  "expect": ["flip", "deal", "shuffle", "turn"]
+}

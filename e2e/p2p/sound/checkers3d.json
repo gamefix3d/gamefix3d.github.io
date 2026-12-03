@@ -1,0 +1,47 @@
+{
+  "steps": [
+    {
+      "click": "#btn-new-game"
+    },
+    {
+      "wait": 300
+    },
+    {
+      "eval": "window.__gf3d.playMove(window.__gf3d.legalMoves()[0])"
+    },
+    {
+      "wait": 2500
+    },
+    {
+      "click": "#btn-undo"
+    },
+    {
+      "wait": 300
+    },
+    {
+      "eval": "window.__gf3d.setState(((m)=>{const a=Array(32).fill('.');for(const [k,v] of Object.entries(m))a[k-1]=v;return a.join('')+':r'})({6:'r',30:'b',31:'b'}))"
+    },
+    {
+      "eval": "window.__gf3d.playMove(window.__gf3d.legalMoves()[0])"
+    },
+    {
+      "wait": 1500
+    },
+    {
+      "eval": "window.__gf3d.setState(((m)=>{const a=Array(32).fill('.');for(const [k,v] of Object.entries(m))a[k-1]=v;return a.join('')+':r'})({18:'r',14:'b',30:'b'}))"
+    },
+    {
+      "eval": "window.__gf3d.playMove(window.__gf3d.legalMoves()[0])"
+    },
+    {
+      "wait": 1500
+    }
+  ],
+  "expect": [
+    "move",
+    "capture",
+    "chime",
+    "shuffle",
+    "slide"
+  ]
+}

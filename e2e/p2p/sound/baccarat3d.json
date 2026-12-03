@@ -1,0 +1,16 @@
+{
+  "steps": [
+    { "click": "[data-chip=\"50\"]" },
+    { "click": "[data-side=\"banker\"]" },
+    { "eval": "window.__gf3d.deal({ player: [{rank:9,suit:'spades',id:'a'},{rank:13,suit:'hearts',id:'b'}], banker: [{rank:5,suit:'clubs',id:'c'},{rank:2,suit:'diamonds',id:'d'}] })" },
+    { "wait": 2200 },
+    { "eval": "window.__gf3d.deal({ player: [{rank:2,suit:'spades',id:'e'},{rank:3,suit:'hearts',id:'f'},{rank:4,suit:'hearts',id:'g'}], banker: [{rank:9,suit:'clubs',id:'h'},{rank:13,suit:'diamonds',id:'i'}] })" },
+    { "wait": 2500 },
+    { "eval": "window.__gf3d.deal({ player: [{rank:5,suit:'spades',id:'j'},{rank:13,suit:'hearts',id:'k'}], banker: [{rank:4,suit:'clubs',id:'l'},{rank:5,suit:'diamonds',id:'m'}] })" },
+    { "wait": 2000 },
+    { "click": "[data-side=\"player\"]" },
+    { "eval": "window.__gf3d.deal({ player: [{rank:4,suit:'spades',id:'n'},{rank:5,suit:'hearts',id:'o'}], banker: [{rank:3,suit:'clubs',id:'p'},{rank:3,suit:'diamonds',id:'q'}] })" },
+    { "wait": 2000 }
+  ],
+  "expect": ["chip", "select", "chips", "shuffle", "deal", "flip", "chime", "coin", "cash", "bad", "tick"]
+}

@@ -1,0 +1,18 @@
+{
+  "steps": [
+    { "eval": "(() => { const m = document.getElementById('mode-select'); m.value = 'local'; m.dispatchEvent(new Event('change')); })()" },
+    { "wait": 300 },
+    { "eval": "window.__gf3d.playMove(4, 4)" },
+    { "eval": "window.__gf3d.playMove(4, 4)" },
+    { "eval": "window.__gf3d.swap()" },
+    { "wait": 300 },
+    { "click": "#btn-undo" },
+    { "click": "#btn-reset" },
+    { "wait": 300 },
+    { "eval": "(() => { const m = document.getElementById('mode-select'); m.value = 'ai'; m.dispatchEvent(new Event('change')); })()" },
+    { "wait": 300 },
+    { "click": "#board" },
+    { "wait": 1500 }
+  ],
+  "expect": ["stone", "whoosh", "error", "slide", "shuffle", "turn"]
+}

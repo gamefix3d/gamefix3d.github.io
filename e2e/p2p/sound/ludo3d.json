@@ -1,0 +1,16 @@
+{
+  "steps": [
+    { "eval": "window.__gf3d.forceDice(6, 3)" },
+    { "click": "#btn-roll" },
+    { "wait": 900 },
+    { "eval": "window.__gf3d.playToken(1)" },
+    { "wait": 700 },
+    { "click": "#btn-roll" },
+    { "wait": 6000 },
+    { "click": "#btn-undo" },
+    { "wait": 300 },
+    { "click": "#btn-reset" },
+    { "wait": 400 }
+  ],
+  "expect": ["dice", "good", "tick", "place", "slide", "shuffle"]
+}

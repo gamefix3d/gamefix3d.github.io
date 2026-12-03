@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "eval": "(async()=>{const $=i=>document.getElementById(i);const sleep=ms=>new Promise(r=>setTimeout(r,ms));\nfor(let i=0;i<100&&$('btn-scramble').disabled;i++)await sleep(150);\n$('scramble-len').value='6';$('scramble-len').dispatchEvent(new Event('input'));\n$('btn-scramble').click();await sleep(300);\nawait window.__gf3d.waitForQueue();await sleep(300);\n$('btn-undo').click();await sleep(300);$('btn-redo').click();await sleep(300);\n$('btn-solve').click();\nfor(let i=0;i<150&&$('btn-play-solution').classList.contains('hidden');i++)await sleep(150);\nif(!$('btn-play-solution').classList.contains('hidden')){$('btn-guide').click();await sleep(300);$('btn-guide-close').click();$('btn-play-solution').click();await window.__gf3d.waitForQueue();await sleep(800);}\n$('btn-reset').click();await sleep(300);})()"
+    },
+    {
+      "wait": 500
+    }
+  ],
+  "expect": [
+    "ratchet",
+    "twist",
+    "slide",
+    "good",
+    "lock",
+    "chime",
+    "whoosh"
+  ]
+}

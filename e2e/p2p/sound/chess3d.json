@@ -1,0 +1,11 @@
+{
+  "steps": [
+    { "eval": "window.__gf3d.playMove({ from: [6, 4], to: [4, 4] })" },
+    { "wait": 2500 },
+    { "click": "#btn-undo" },
+    { "wait": 400 },
+    { "click": "#btn-reset" },
+    { "wait": 400 }
+  ],
+  "expect": ["slide", "move", "shuffle"]
+}

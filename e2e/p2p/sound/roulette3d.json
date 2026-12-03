@@ -1,0 +1,19 @@
+{
+  "steps": [
+    { "click": "[data-chip=\"25\"]" },
+    { "click": "[data-bet=\"red\"]" },
+    { "click": "#btn-double" },
+    { "click": "#btn-undo" },
+    { "eval": "window.__gf3d.spin(1)" },
+    { "wait": 3200 },
+    { "click": "#btn-straight" },
+    { "eval": "window.__gf3d.spin(17)" },
+    { "wait": 3200 },
+    { "click": "[data-bet=\"red\"]" },
+    { "click": "#btn-clear" },
+    { "click": "[data-bet=\"red\"]" },
+    { "eval": "window.__gf3d.spin(2)" },
+    { "wait": 3200 }
+  ],
+  "expect": ["chip", "chips", "wheel", "tick", "clack", "coin", "cash", "chime", "bad"]
+}

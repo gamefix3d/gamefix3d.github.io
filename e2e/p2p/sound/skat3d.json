@@ -1,0 +1,17 @@
+{
+  "steps": [
+    {
+      "eval": "(async()=>{const $=i=>document.getElementById(i);const sleep=ms=>new Promise(r=>setTimeout(r,ms));const tap=(x,y)=>{const c=$('board'),r=c.getBoundingClientRect();const o={clientX:r.left+r.width*x,clientY:r.top+r.height*y,bubbles:true,pointerId:1};c.dispatchEvent(new PointerEvent('pointerdown',o));c.dispatchEvent(new PointerEvent('pointerup',o));};\n$('btn-new-hand').click(); await sleep(1500);\nfor (let i = 0; i < 60 && $('bid-controls').classList.contains('hidden') === false; i++) {\n  if (!$('btn-bid').disabled) { if (i % 2) $('btn-bid').click(); else $('btn-pass').click(); }\n  await sleep(300);\n}\nfor (let i = 0; i < 20 && $('declare-controls').classList.contains('hidden') && $('bid-controls').classList.contains('hidden') && false; i++) await sleep(200);\nfor (let k = 0; k < 40; k++) { for (const x of [0.32, 0.4, 0.48, 0.56, 0.64, 0.7]) { tap(x, 0.78); await sleep(120); } if (!$('declare-controls').classList.contains('hidden')) document.querySelector('[data-mode=grand]').click(); await sleep(700); }\n})()"
+    },
+    {
+      "wait": 500
+    }
+  ],
+  "expect": [
+    "shuffle",
+    "deal",
+    "tick",
+    "lock",
+    "chime"
+  ]
+}

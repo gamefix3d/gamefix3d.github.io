@@ -15,3 +15,4 @@ Prioritized list of upcoming 3D games to build and integrate into the shell:
 - **[Medium]** **Game epoch on every P2P message** to resolve simultaneous "New Game" presses (known race in the dice games).
 - **[Medium]** **Commit-reveal shuffles** for hidden-information P2P games (Dominoes, Rummy) so the host cannot cheat.
 - **[Low]** Shared lobby / public matchmaking, in-game chat and emotes, spectator links.
+- **[Medium]** **Shared theme/sound settings panel** in the shell (volume slider, music bed, default focus mode) applied to every game via localStorage.

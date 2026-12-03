@@ -1,0 +1,11 @@
+{
+  "own": true,
+  "steps": [
+    { "eval": "window.__h = async (mode) => { const q = (id) => document.getElementById(id); const s = (ms) => new Promise((r) => setTimeout(r, ms)); q('btn-deal').click(); await s(1200); for (let i = 0; i < 120; i++) { if (/ wins? \\$/.test(q('status-pill').textContent)) break; if (!q('btn-fold').disabled) { if (mode === 'fold') q('btn-fold').click(); else if (mode === 'allin') { document.querySelector('[data-preset=allin]').click(); q('btn-raise').click(); } else if (mode === 'raise') { q('btn-raise').click(); } else q('btn-call').click(); } await s(250); } await s(900); }" },
+    { "eval": "window.__h('call')" },
+    { "eval": "window.__h('raise')" },
+    { "eval": "window.__h('fold')" },
+    { "eval": "window.__h('allin')" }
+  ],
+  "expect": ["playDeal", "playChip", "playFlip", "playFold", "playChipStack", "playAllIn"]
+}

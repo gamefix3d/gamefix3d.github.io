@@ -1,0 +1,16 @@
+{
+  "own": true,
+  "steps": [
+    { "click": "#btn-rotate" },
+    { "click": "#btn-randomize" },
+    { "click": "#btn-start-battle" },
+    { "wait": 500 },
+    { "eval": "window.__gf3d.renderer.onCellHover({ side: 'enemy', r: 2, c: 3 })" },
+    { "wait": 150 },
+    { "eval": "window.__gf3d.renderer.onCellHover({ side: 'enemy', r: 5, c: 5 })" },
+    { "wait": 150 },
+    { "eval": "window.__gf3d.fire(5, 5)" },
+    { "wait": 6000 }
+  ],
+  "expect": ["playRotate", "playPlace", "playHorn", "playBlip", "playFire"]
+}

@@ -23,3 +23,12 @@ node e2e/p2p/lan.mjs <id> http://localhost:5600/<id>/
 
 Variant 1 scans both QR codes (the camera is faked with a canvas stream of the other page's QR); variant 2 opens the
 `?lan=` invite link, checks that a bad reply code is rejected, then pastes the real one. Both verify two-way messaging.
+
+## Focus mode and sound effects
+
+```bash
+node e2e/p2p/focus.mjs <id> http://localhost:5600/<id>/   # focus mode: layout, reachable controls, restore on exit
+node e2e/p2p/sound.mjs <id> http://localhost:5600/<id>/   # sfx: expected sound names for the scripted run in sound/<id>.json
+```
+
+Per-game focus exceptions live in `focus-skip/<id>.json`; sound specs in `sound/<id>.json`.

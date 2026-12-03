@@ -1,0 +1,10 @@
+{
+  "own": true,
+  "steps": [
+    { "eval": "window.__gf3d.bowl({ pos: 0.1, angle: 0, power: 1, spin: 0 })" },
+    { "wait": 800 },
+    { "eval": "window.__gf3d.bowl({ pos: -1, angle: -12, power: 0.75, spin: 0 })" },
+    { "wait": 800 }
+  ],
+  "expect": ["startRollSound", "playBallRelease", "playPinImpact", "playPinCrash", "playGutterThud"]
+}

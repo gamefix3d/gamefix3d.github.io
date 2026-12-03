@@ -1,0 +1,10 @@
+{
+  "own": true,
+  "steps": [
+    { "click": "#btn-roll" },
+    { "wait": 3500 },
+    { "eval": "(async () => { const g = window.__gf3d; for (let i = 0; i < 40; i++) { if (g.isHumanTurn() && g.game.phase === 'roll') document.getElementById('btn-roll').click(); else if (g.isHumanTurn() && g.game.phase === 'move' && g.game.remaining.length) { const m = g.legal()[0]; g.clickPoint(m.from); g.clickPoint(m.to); break; } await new Promise((r) => setTimeout(r, 400)); } })()" },
+    { "wait": 800 }
+  ],
+  "expect": ["playDiceRoll", "playDieClack", "playPick", "playCheckerMove"]
+}
