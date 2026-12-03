@@ -8,6 +8,7 @@
    - Top-left clickable `<a href="/">` `.logo-mark` linking back to the app shell.
    - `Play` / `Rules` tabs, dark glassmorphism Tailwind v4 styling, and right-panel appearance/theme `<select>` pickers persisted in `localStorage` (`src/themes.js`).
    - Consistent end-game celebration & result effects (`src/endgame.js`: confetti/ember/shimmer particle bursts, Web Audio chimes, and glassmorphic result overlay with `Play Again` and `View Board`, or non-blocking floating win banners for round-based casino games).
+   - **Online P2P mode for every game that two people can play**: an `Online` option in the mode selector, backed by the shared `src/p2p-core.js` + `src/p2p-ui.js` (copy from `chess3d`, keep them game-agnostic) and the `peerjs` dependency. Host gets a 6-character room code and invite link (`?join=CODE` auto-joins), guest joins; host = first mover. Apply the authority principle (whoever performs a random action sends its outcome), validate every remote payload with the game engine, keep pure protocol logic in a unit-tested `src/online.js`, expose the `?e2e` test hook (`window.__gf3d`), and add a two-browser e2e script in `gamefix3d.github.io/e2e/p2p/<id>.mjs`. Tag the game with `Online` in `games.json`.
 3. **Documentation**:
    - Every game repository must include `FEATURES.md`, `BACKLOG.md`, and `AGENTS.md`. Update `FEATURES.md` and `BACKLOG.md` whenever backlog items are implemented.
 4. **Automated Tests**:

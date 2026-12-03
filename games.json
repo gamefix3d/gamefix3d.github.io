@@ -25,7 +25,7 @@
       "title": "Chess 3D",
       "blurb": "Play against AI or a friend, explore openings, and master tactics on a real-time 3D board.",
       "accent": "#f59e0b",
-      "tags": ["Strategy", "3D", "AI"]
+      "tags": ["Strategy", "3D", "AI", "Online"]
     },
     {
       "id": "backgammon3d",
@@ -34,7 +34,7 @@
       "title": "Backgammon 3D",
       "blurb": "Roll the dice, race your checkers home, double the stakes, and master strategy in real-time 3D.",
       "accent": "#38bdf8",
-      "tags": ["Board", "3D", "AI"]
+      "tags": ["Board", "3D", "AI", "Online"]
     },
     {
       "id": "checkers3d",
@@ -43,7 +43,7 @@
       "title": "Checkers 3D",
       "blurb": "Play classic American Checkers against AI or a friend, master multi-jumps, and explore tactics in 3D.",
       "accent": "#f43f5e",
-      "tags": ["Strategy", "3D", "AI"]
+      "tags": ["Strategy", "3D", "AI", "Online"]
     },
     {
       "id": "reversi3d",
@@ -52,7 +52,7 @@
       "title": "Reversi 3D",
       "blurb": "Outflank your opponent, flip discs in 3D, and master corner strategy against AI or a friend.",
       "accent": "#14b8a6",
-      "tags": ["Strategy", "3D", "AI"]
+      "tags": ["Strategy", "3D", "AI", "Online"]
     },
     {
       "id": "mill3d",
@@ -61,7 +61,7 @@
       "title": "Mill 3D",
       "blurb": "Place pieces, form mills, fly at three men, and outsmart the AI in classic Nine Men's Morris.",
       "accent": "#f97316",
-      "tags": ["Strategy", "3D", "AI"]
+      "tags": ["Strategy", "3D", "AI", "Online"]
     },
     {
       "id": "ludo3d",
@@ -70,7 +70,7 @@
       "title": "Ludo 3D",
       "blurb": "Roll the dice, race your four tokens around the board, capture opponents, and reach Home first.",
       "accent": "#eab308",
-      "tags": ["Board", "3D", "AI"]
+      "tags": ["Board", "3D", "AI", "Online"]
     },
     {
       "id": "seabattle3d",
@@ -79,7 +79,7 @@
       "title": "Seabattle 3D",
       "blurb": "Deploy your fleet, hunt enemy ships on a 3D ocean grid, and sink the Admiral AI.",
       "accent": "#0ea5e9",
-      "tags": ["Strategy", "3D", "Naval"]
+      "tags": ["Strategy", "3D", "Naval", "Online"]
     },
     {
       "id": "pool3d",
@@ -88,7 +88,7 @@
       "title": "Pool 3D",
       "blurb": "Aim, set power, sink solids or stripes, and pocket the 8-ball on a 3D billiards table.",
       "accent": "#10b981",
-      "tags": ["Arcade", "3D", "AI"]
+      "tags": ["Arcade", "3D", "AI", "Online"]
     },
     {
       "id": "rummy3d",
@@ -97,7 +97,7 @@
       "title": "Rummy 3D",
       "blurb": "Draw, form sets and runs, lay down melds, and empty your hand before the AI.",
       "accent": "#8b5cf6",
-      "tags": ["Cards", "3D", "AI"]
+      "tags": ["Cards", "3D", "AI", "Online"]
     },
     {
       "id": "roulette3d",
@@ -178,7 +178,7 @@
       "title": "Go 3D",
       "blurb": "Place slate and shell stones on a 3D wooden goban, capture groups, and claim territory.",
       "accent": "#f59e0b",
-      "tags": ["Strategy", "3D", "AI"]
+      "tags": ["Strategy", "3D", "AI", "Online"]
     },
     {
       "id": "hex3d",
@@ -187,7 +187,7 @@
       "title": "Hex 3D",
       "blurb": "Build an unbroken hexagonal bridge across the board before your opponent.",
       "accent": "#38bdf8",
-      "tags": ["Strategy", "3D", "AI"]
+      "tags": ["Strategy", "3D", "AI", "Online"]
     },
     {
       "id": "dominoes3d",
@@ -196,7 +196,7 @@
       "title": "Dominoes 3D",
       "blurb": "Match open ends, draw from the boneyard, and empty your hand on a 3D felt table.",
       "accent": "#10b981",
-      "tags": ["Board", "3D", "AI"]
+      "tags": ["Board", "3D", "AI", "Online"]
     },
     {
       "id": "yahtzee3d",
@@ -205,7 +205,7 @@
       "title": "Yahtzee 3D",
       "blurb": "Roll 5 3D dice, lock keepers, and fill all 13 scorecard categories against AI.",
       "accent": "#eab308",
-      "tags": ["Dice", "3D", "AI"]
+      "tags": ["Dice", "3D", "AI", "Online"]
     },
     {
       "id": "bowling3d",
@@ -214,7 +214,7 @@
       "title": "Bowling 3D",
       "blurb": "Aim, set power and hook spin, and knock down all 10 pins across 10 frames.",
       "accent": "#0ea5e9",
-      "tags": ["Arcade", "3D", "Physics"]
+      "tags": ["Arcade", "3D", "Physics", "Online"]
     },
     {
       "id": "airhockey3d",
@@ -223,7 +223,7 @@
       "title": "Air Hockey 3D",
       "blurb": "Glide your mallet across a neon 3D rink and score 7 goals against the AI striker.",
       "accent": "#22d3ee",
-      "tags": ["Arcade", "3D", "AI"]
+      "tags": ["Arcade", "3D", "AI", "Online"]
     },
     {
       "id": "minesweeper3d",

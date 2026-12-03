@@ -1,0 +1,7 @@
+{
+  "name": "gamefix3d-p2p-e2e",
+  "private": true,
+  "type": "module",
+  "description": "Two-browser WebRTC end-to-end checks for the P2P game modes (not part of the site build)",
+  "dependencies": { "playwright-core": "^1.50.0" }
+}
