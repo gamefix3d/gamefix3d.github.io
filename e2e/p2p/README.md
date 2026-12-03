@@ -12,3 +12,14 @@ node e2e/p2p/<id>.mjs http://localhost:5600/<id>/   # run from the shell repo
 
 Each game exposes `window.__gf3d` when opened with `?e2e` (see the game's AGENTS.md).
 `lib.mjs` holds the shared `launchPair` helper. Occasional first-connection timeouts are PeerJS-broker flakes; rerun.
+
+## Same-network (LAN) mode
+
+`lan.mjs` covers the serverless LAN transport (no PeerJS broker involved) for any game:
+
+```bash
+node e2e/p2p/lan.mjs <id> http://localhost:5600/<id>/
+```
+
+Variant 1 scans both QR codes (the camera is faked with a canvas stream of the other page's QR); variant 2 opens the
+`?lan=` invite link, checks that a bad reply code is rejected, then pastes the real one. Both verify two-way messaging.
